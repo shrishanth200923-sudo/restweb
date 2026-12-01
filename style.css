@@ -1,0 +1,26 @@
+:root{--navy:#1F3A5F;--mustard:#F2B705;--cream:#FFF6E5;--peach:#FBE3C8;--ink:#1B1B1B;--grey:#EEF0F2}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;background:var(--grey);color:var(--ink);line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px}
+header{text-align:center}
+.logo{display:inline-flex;align-items:center;gap:20px;font:700 44px "Courier New",monospace;letter-spacing:10px;color:var(--navy)}
+.logo i{width:70px;height:90px;background:var(--navy);border-radius:60% 0 60% 0;display:inline-block}
+nav{display:flex;justify-content:space-around;background:#2a2a2a;border-radius:18px;padding:14px;margin:24px 0}
+nav a{color:#fff;font:700 24px "Courier New",monospace;text-decoration:none;padding:4px 14px}
+nav a:hover,nav a.on{color:var(--mustard)}
+.banner{min-height:240px;border-radius:24px;padding:30px;color:#fff;background:linear-gradient(rgba(31,58,95,.45),rgba(31,58,95,.45)),url(images/banner.jpg) center/cover,linear-gradient(120deg,var(--navy),var(--mustard))}
+.banner h1{font-size:44px;margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:28px 0}
+.card{background:var(--peach);border-radius:24px;padding:24px}
+.card h2{font-size:28px;margin:0 0 16px}
+.img{height:200px;border-radius:6px;background:var(--navy) center/cover;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:64px}
+.card a{color:var(--navy);font-weight:700}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.menu-grid .card{padding:16px}.menu-grid .img{height:130px;font-size:48px;background:var(--cream)}
+.price{color:var(--navy);font-weight:700}
+.photo{width:140px;height:140px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,var(--navy),var(--mustard)) center/cover;color:#fff;font:700 40px Georgia;display:flex;align-items:center;justify-content:center}
+.team .card{text-align:center}
+address{font-style:normal;font-size:20px}
+footer{background:var(--navy);color:#fff;text-align:center;padding:20px;margin-top:40px}
+footer b{color:var(--mustard)}
+@media(max-width:640px){.logo{font-size:26px;letter-spacing:4px}nav{flex-direction:column;text-align:center}}
